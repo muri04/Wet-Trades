@@ -1,0 +1,50 @@
+{
+    "Alert": {
+        "ToMany": false,
+        "Parent": ""
+    },
+    "Project": {
+        "ToMany": false,
+        "Parent": ""
+    },
+    "Responsibility": {
+        "ToMany": false,
+        "Parent": ""
+    },
+    "Role": {
+        "ToMany": false,
+        "Parent": ""
+    },
+    "Subcontract": {
+        "ToMany": false,
+        "Parent": ""
+    },
+    "Subcontractor": {
+        "ToMany": false,
+        "Parent": ""
+    },
+    "SubcontractorResponsibility": {
+        "ToMany": false,
+        "Parent": ""
+    },
+    "SubcontractTradeItem": {
+        "ToMany": false,
+        "Parent": ""
+    },
+    "Trade": {
+        "ToMany": false,
+        "Parent": ""
+    },
+    "TradeItem": {
+        "ToMany": false,
+        "Parent": ""
+    },
+    "User": {
+        "ToMany": false,
+        "Parent": ""
+    },
+    "UserRole": {
+        "ToMany": false,
+        "Parent": ""
+    }
+}
